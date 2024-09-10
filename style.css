@@ -923,8 +923,9 @@ main{
  }
 
  .project-item.active{
+  margin-bottom: 1rem;
   display: inline-block !important;
-  width: 50%;
+  width: 90%;
   animation: scaleUp 0.25s ease forwards;
  } 
 
@@ -1007,6 +1008,7 @@ main{
  .project-title,
  .project-category{
   margin-left: 10px;
+  text-align: center;
  }
 
  .project-title{
