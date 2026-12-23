@@ -86,7 +86,11 @@ h2{font-size:clamp(1.8rem,3.4vw,2.7rem);font-weight:700;margin-bottom:30px}
 .note{color:var(--soft);max-width:44rem}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 24px;margin-top:22px}
 .grid.big{grid-template-columns:repeat(2,1fr)}
-.grid a{text-decoration:none;min-width:0}
+.grid.many{grid-template-columns:repeat(4,1fr);gap:28px 20px}
+.grid>*{text-decoration:none;min-width:0}
+.grid.many img{aspect-ratio:8/5;height:auto;object-fit:cover;object-position:top}
+.grid.many a b::after{content:" ↗";color:var(--soft);font-weight:400}
+[dir=rtl] .grid.many a b::after{content:" ↖"}
 .grid img{width:100%;border-radius:12px;margin-bottom:12px;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
 .grid a:hover img{transform:translateY(-5px)}
 .grid a:hover b{text-decoration:underline}
@@ -115,6 +119,7 @@ footer h2{margin-bottom:16px}
  .rows h3{grid-column:1}.rows a{grid-column:2;grid-row:1}
  .rows p,.rows span{grid-column:1/-1}
  .grid{grid-template-columns:repeat(2,1fr)}
+ .grid.many{grid-template-columns:repeat(3,1fr)}
 }
 @media(max-width:640px){
  .wrap{width:calc(100% - 36px)}
@@ -135,6 +140,7 @@ footer h2{margin-bottom:16px}
  .phones img+img{margin-top:32px}
  .grid{gap:22px 14px}
  .grid.big{grid-template-columns:1fr}
+ .grid.many{grid-template-columns:repeat(2,1fr);gap:22px 14px}
  .jobs li{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
