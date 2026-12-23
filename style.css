@@ -28,7 +28,8 @@ nav a:hover{text-decoration:underline}
 .hero-main{display:grid;grid-template-columns:1fr auto;gap:24px 48px;align-items:end}
 .hero-text{align-self:center;padding-block:clamp(28px,5vh,56px)}
 h1{font-size:clamp(2.35rem,5.6vw,4.6rem);font-weight:700;text-align:center}
-h1 [lang]{display:block;font-size:.72em;font-weight:500;margin-top:.22em}
+h1[lang=en]{letter-spacing:-.025em}
+.role{font-size:clamp(1.2rem,2.3vw,1.9rem);font-weight:600;line-height:1.35;color:#ffc93c;text-align:center;margin:12px 0 0}
 .pitch{font-size:clamp(1.1rem,1.6vw,1.35rem);line-height:1.55;max-width:34rem;margin:22px 0 28px}
 .photo{width:clamp(300px,33vw,430px);animation:rise .8s cubic-bezier(.2,.8,.2,1) backwards}
 .actions{display:flex;flex-wrap:wrap;gap:10px}
